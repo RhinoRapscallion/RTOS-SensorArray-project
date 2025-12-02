@@ -1,0 +1,14 @@
+../Core/Src/main.c:134:6:UART_Send	32	static
+../Core/Src/main.c:152:5:main	56	static
+../Core/Src/main.c:265:6:SystemClock_Config	88	static
+../Core/Src/main.c:313:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:347:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:380:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:439:6:ControlTask	56	static
+../Core/Src/main.c:496:6:DummySensorTask	32	static
+../Core/Src/main.c:530:6:UARTTask	24	static
+../Core/Src/main.c:553:6:I2C1Task	72	static
+../Core/Src/main.c:677:6:THIS_TASK_NO_WORK	40	static
+../Core/Src/main.c:734:6:StartDefaultTask	16	static
+../Core/Src/main.c:753:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:771:6:Error_Handler	4	static,ignoring_inline_asm
